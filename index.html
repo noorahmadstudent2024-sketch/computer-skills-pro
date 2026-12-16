@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Noor Ahmad | Computer Operator and Data Entry, Karachi</title>
 <meta name="description" content="Noor Ahmad, fresher Computer Operator, Data Entry and Office Assistant in Karachi. MS Excel, MS Word, HTML, CSS and JavaScript. Download CV or contact on WhatsApp.">
 <meta name="theme-color" content="#1f2937">
@@ -23,10 +23,11 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--text);background:var(--paper)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:break-word;-webkit-tap-highlight-color:transparent;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--text);background:var(--paper)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
 h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
 
 /* top bar */
@@ -36,7 +37,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
 .bar nav{display:flex;gap:1.1rem}
 .bar nav a{text-decoration:none;color:#d6dde6;font-weight:600;font-size:.97rem}
 .bar nav a:hover{color:var(--mint)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;font:700 1rem var(--body);text-decoration:none;border-radius:.55rem;padding:.62rem 1.1rem;border:2px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:700 1rem var(--body);text-decoration:none;border-radius:.55rem;min-height:2.75rem;justify-content:center;padding:.5rem 1.1rem;border:2px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
 .btn:hover{background:#0b8a60;border-color:#0b8a60}
 .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn.ghost:hover{background:rgba(124,227,191,.15)}
@@ -51,7 +52,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
 .fbar .nb{width:4.6rem;padding:.5rem .7rem;border-right:1px solid #d6e2dc;font-weight:700;color:#0f6e4d}
 .fbar .fx{padding:.5rem .7rem;color:#0f9d6e;font-style:italic;font-weight:700}
 .fbar .fv{padding:.5rem .4rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.grid{display:grid;grid-template-columns:2.4rem minmax(5.2rem,9rem) 1fr}
+.grid{display:grid;grid-template-columns:2.4rem minmax(5.2rem,9rem) minmax(0,1fr)}
 .grid>*{border-right:1px solid #e3ebe7;border-bottom:1px solid #e3ebe7}
 .ch,.rh{background:var(--head);color:#5c6675;font-weight:600;font-size:.85rem;display:flex;align-items:center;justify-content:center;padding:.3rem}
 .cell{padding:.7rem .9rem;background:#fff;text-align:left;font:inherit;color:inherit;border-top:0;border-left:0;cursor:cell;display:block;width:100%}
@@ -62,6 +63,11 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
 .cell .links{display:flex;flex-wrap:wrap;gap:.6rem}
 .cell .links a{font-weight:700;color:#0b7a55}
 .hint{margin-top:.7rem;font-size:.93rem;color:#9fb0c2}
+.touch{display:none}
+@media (hover:none){.kb{display:none}.touch{display:inline}}
+.menu{display:none;background:none;border:2px solid #4b5a6c;color:#fff;border-radius:.5rem;width:2.75rem;height:2.75rem;cursor:pointer;align-items:center;justify-content:center}
+.menu span,.menu span:before,.menu span:after{display:block;width:1.2rem;height:2px;background:#fff;position:relative;content:''}
+.menu span:before{position:absolute;top:-6px}.menu span:after{position:absolute;top:6px}
 
 /* sections */
 section{padding:4rem 0}
@@ -96,7 +102,7 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:.4rem;font-weight:800;color:
 .certs p{color:var(--muted)}
 
 #projects[hidden]{display:none}
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1.2rem}
 .proj a{display:block;text-decoration:none;border:1.5px solid var(--line);border-radius:.6rem;padding:1.1rem}
 .proj a:hover{border-color:var(--green)}
 .proj h3{font-size:1.15rem;margin-bottom:.3rem}.proj p{color:var(--muted)}
@@ -109,15 +115,39 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:.4rem;font-weight:800;color:
 .rows b{min-width:5.5rem;color:var(--mint)}
 .rows a{text-decoration:none;font-weight:600}.rows a:hover{text-decoration:underline}
 .actions{display:flex;flex-wrap:wrap;gap:.8rem}
-footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0;font-size:.93rem}
+footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0 calc(1.2rem + env(safe-area-inset-bottom));font-size:.93rem}
 
+@media (max-width:900px){
+  .svc li{grid-template-columns:minmax(8rem,12rem) 1fr}
+  .skills{gap:1.6rem}
+}
 @media (max-width:720px){
-  .bar nav{display:none}
+  html{scroll-padding-top:4.2rem}
+  body{font-size:1rem}
+  .bar .wrap{gap:.6rem;position:relative}
+  .menu{display:inline-flex}
+  .bar nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);border-bottom:3px solid var(--green);padding:.3rem max(1.25rem,env(safe-area-inset-right)) 1rem max(1.25rem,env(safe-area-inset-left))}
+  .bar nav.open{display:flex}
+  .bar nav a{padding:.9rem 0;border-bottom:1px solid #374454;font-size:1.05rem}
+  .bar .btn{padding:.45rem .8rem;font-size:.92rem}
+  .hero{padding:1.8rem 0 2.2rem}
+  .hero .intro p{font-size:1.05rem}
+  .fbar{font-size:.8rem}.fbar .nb{width:3.3rem;padding:.5rem}.fbar .fx{padding:.5rem .4rem}
+  .grid{grid-template-columns:1.7rem 4.9rem minmax(0,1fr)}
+  .cell{padding:.65rem .55rem;font-size:.97rem}
+  .cell.lab{font-size:.9rem}
+  .cell h1{font-size:2rem}
   .svc li{grid-template-columns:1fr;gap:.2rem}
   .skills{grid-template-columns:1fr;gap:1.8rem}
-  .grid{grid-template-columns:1.9rem minmax(4.4rem,6.4rem) 1fr}
-  .cell{padding:.6rem .6rem}
-  section{padding:3rem 0}
+  .rows li{flex-direction:column;gap:.1rem}
+  .rows a,.rows span{overflow-wrap:anywhere}
+  .actions .btn{width:100%}
+  section{padding:2.6rem 0}
+  .lead{margin-bottom:1.4rem}
+}
+@media (max-width:360px){
+  .bar .btn{display:none}
+  .grid{grid-template-columns:1.5rem 4.4rem minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.bar,.hint{display:none}}
@@ -128,13 +158,14 @@ footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0;font-size:.93rem}
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#top">Noor Ahmad</a>
-    <nav aria-label="Main">
+    <nav aria-label="Main" id="mainNav">
       <a href="#work">What I do</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="btn" href="Noor-Ahmad-CV-Computer-Operator.pdf" download>Download CV</a>
+    <button class="menu" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><span></span></button>
   </div>
 </header>
 
@@ -142,7 +173,7 @@ footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0;font-size:.93rem}
 <section class="hero" style="padding-bottom:3.4rem">
   <div class="wrap">
     <div class="intro">
-      <p>Fresher in Karachi looking for a Computer Operator, Data Entry or Office Assistant job. This sheet is my profile. Click any cell.</p>
+      <p>Fresher in Karachi looking for a Computer Operator, Data Entry or Office Assistant job. This sheet is my profile. Tap or click any cell.</p>
     </div>
 
     <div class="sheet" role="group" aria-label="Profile shown as a spreadsheet">
@@ -183,7 +214,7 @@ footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0;font-size:.93rem}
         </div>
       </div>
     </div>
-    <p class="hint">Tip: use the arrow keys or click to move between cells.</p>
+    <p class="hint"><span class="kb">Tip: use the arrow keys or click to move between cells.</span><span class="touch">Tap any cell to see its formula.</span></p>
   </div>
 </section>
 
@@ -289,6 +320,13 @@ const PROJECTS = [];
     const link = document.createElement('a'); link.href = '#projects'; link.textContent = 'Sample work';
     nav.insertBefore(link, nav.children[1]);
   }
+
+  /* mobile menu */
+  const mb = document.getElementById('menuBtn'), nav = document.getElementById('mainNav');
+  function setMenu(open){ nav.classList.toggle('open', open); mb.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  mb.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function(e){ if (e.target.tagName === 'A') setMenu(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setMenu(false); });
 
   /* spreadsheet hero */
   const cells = Array.from(document.querySelectorAll('.cell[data-ref]'));
