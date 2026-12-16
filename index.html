@@ -1,356 +1,273 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Noor Ahmad | Computer Operator and Data Entry, Karachi</title>
-<meta name="description" content="Noor Ahmad, fresher Computer Operator, Data Entry and Office Assistant in Karachi. MS Excel, MS Word, HTML, CSS and JavaScript. Download CV or contact on WhatsApp.">
-<meta name="theme-color" content="#1f2937">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2937'/%3E%3Cpath d='M18 46V18h6l16 21V18h6v28h-6L24 25v21z' fill='%237ce3bf'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Noor Ahmad, fresher Computer Operator, Data Entry and Office Assistant in Karachi. MS Excel, MS Word, HTML, CSS, JavaScript and AI automation with Claude Skills.">
+<meta name="theme-color" content="#1f3a68">
 <style>
 :root{
-  --ink:#1f2937; --green:#0f9d6e; --mint:#7ce3bf; --paper:#f7faf8; --soft:#eef6f3;
-  --text:#273241; --muted:#5c6675; --line:#d6e2dc; --sheet:#ffffff; --head:#e8efec;
-  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
-  --body:'Source Sans 3','Segoe UI',system-ui,-apple-system,sans-serif;
+  --paper:#fafbfd; --cell:#ffffff; --grid:#d8dfeb; --ink:#12203a; --muted:#4a5a75;
+  --green:#1f3a68; --green-soft:#e6ecf7; --blue:#2b579a; --hl:#ffb36b; --accent:#e8650a; --code:#0f1c36; --code-ink:#d6e2f7;
 }
 @media (prefers-color-scheme:dark){
-  :root{ --paper:#101722; --soft:#16202c; --text:#dfe6ee; --muted:#9aa7b6; --line:#263444; --sheet:#ffffff; --head:#e8efec; --green:#2fd19b; }
-  .sheet{ --text:#273241; --muted:#5c6675; --line:#d6e2dc; --green:#0f9d6e }
+  :root:not([data-theme="light"]){
+    --paper:#0c1424; --cell:#131f36; --grid:#25344f; --ink:#e8eefa; --muted:#9fb0cc;
+    --green:#7fa6e8; --green-soft:#1a2c4d; --blue:#9bbcf2; --hl:#8a4a12; --accent:#ff9a4d; --code:#08101f; --code-ink:#c9d8f3;
+  }
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{overflow-wrap:break-word;-webkit-tap-highlight-color:transparent;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--text);background:var(--paper)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
-.wrap{max-width:68rem;margin:0 auto;padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
-h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em}
+:root[data-theme="dark"]{
+  --paper:#0c1424; --cell:#131f36; --grid:#25344f; --ink:#e8eefa; --muted:#9fb0cc;
+    --green:#7fa6e8; --green-soft:#1a2c4d; --blue:#9bbcf2; --hl:#8a4a12; --accent:#ff9a4d; --code:#08101f; --code-ink:#c9d8f3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:48px 48px;background-attachment:fixed;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body::before{content:"";position:fixed;inset:0;background:var(--paper);opacity:.86;z-index:-1}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:.4rem}
+h3{font-size:1.15rem}
+p{margin:.3rem 0 0}
+.lead{color:var(--muted);max-width:60ch}
 
-/* top bar */
-.bar{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;border-bottom:3px solid var(--green)}
-.bar .wrap{display:flex;align-items:center;gap:1.2rem;min-height:3.5rem}
-.brand{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none;margin-right:auto}
-.bar nav{display:flex;gap:1.1rem}
-.bar nav a{text-decoration:none;color:#d6dde6;font-weight:600;font-size:.97rem}
-.bar nav a:hover{color:var(--mint)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;font:700 1rem var(--body);text-decoration:none;border-radius:.55rem;min-height:2.75rem;justify-content:center;padding:.5rem 1.1rem;border:2px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
-.btn:hover{background:#0b8a60;border-color:#0b8a60}
-.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
-.btn.ghost:hover{background:rgba(124,227,191,.15)}
-.bar .btn{padding:.42rem .9rem;font-size:.95rem}
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--cell);border-bottom:3px solid var(--accent);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.1rem;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);padding:6px 10px;border-radius:6px;font-size:.95rem}
+nav a:hover{background:var(--green-soft)}
+.theme{background:none;border:1px solid var(--grid);color:var(--ink);border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit;font-size:.9rem}
 
-/* hero: the spreadsheet */
-.hero{background:var(--ink);color:#fff;padding:3rem 0 3.4rem}
-.hero .intro{max-width:40rem;margin-bottom:1.6rem}
-.hero .intro p{color:#c9d3de;font-size:1.15rem}
-.sheet{background:var(--sheet);color:#273241;border-radius:.6rem;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:1rem}
-.fbar{display:flex;align-items:center;border-bottom:1px solid #d6e2dc;background:#f5f8f6;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem}
-.fbar .nb{width:4.6rem;padding:.5rem .7rem;border-right:1px solid #d6e2dc;font-weight:700;color:#0f6e4d}
-.fbar .fx{padding:.5rem .7rem;color:#0f9d6e;font-style:italic;font-weight:700}
-.fbar .fv{padding:.5rem .4rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.grid{display:grid;grid-template-columns:2.4rem minmax(5.2rem,9rem) minmax(0,1fr)}
-.grid>*{border-right:1px solid #e3ebe7;border-bottom:1px solid #e3ebe7}
-.ch,.rh{background:var(--head);color:#5c6675;font-weight:600;font-size:.85rem;display:flex;align-items:center;justify-content:center;padding:.3rem}
-.cell{padding:.7rem .9rem;background:#fff;text-align:left;font:inherit;color:inherit;border-top:0;border-left:0;cursor:cell;display:block;width:100%}
-.cell.lab{font-weight:700;color:#5c6675;background:#fafcfb}
-.cell[aria-selected="true"]{outline:2.5px solid #0f9d6e;outline-offset:-2.5px;background:#f1faf6}
-.cell h1{font-size:clamp(1.9rem,6vw,3.3rem);color:#1f2937;font-weight:800}
-.cell.big{padding:1rem .9rem}
-.cell .links{display:flex;flex-wrap:wrap;gap:.6rem}
-.cell .links a{font-weight:700;color:#0b7a55}
-.hint{margin-top:.7rem;font-size:.93rem;color:#9fb0c2}
-.touch{display:none}
-@media (hover:none){.kb{display:none}.touch{display:inline}}
-.menu{display:none;background:none;border:2px solid #4b5a6c;color:#fff;border-radius:.5rem;width:2.75rem;height:2.75rem;cursor:pointer;align-items:center;justify-content:center}
-.menu span,.menu span:before,.menu span:after{display:block;width:1.2rem;height:2px;background:#fff;position:relative;content:''}
-.menu span:before{position:absolute;top:-6px}.menu span:after{position:absolute;top:6px}
+/* hero */
+.hero{padding:56px 0 40px}
+.formula{display:flex;align-items:center;border:1px solid var(--grid);background:var(--cell);border-radius:6px;font:.9rem/1 Consolas,"Courier New",monospace;overflow:hidden;max-width:560px}
+.formula b{background:var(--green-soft);color:var(--green);padding:10px 14px;border-right:1px solid var(--grid)}
+.formula span{padding:10px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.formula i{display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero h1{font-size:clamp(2.6rem,9vw,5rem);margin:26px 0 10px;letter-spacing:-.02em}
+.hero h1 mark{background:var(--hl);color:inherit;padding:0 .12em}
+.hero .lead{font-size:1.15rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--green)}
+.btn.primary{background:var(--green);color:var(--paper)}
+.btn.ghost{color:var(--green);background:var(--cell)}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:36px;border:1px solid var(--grid);background:var(--cell);border-radius:8px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--grid);border-bottom:1px solid var(--grid)}
+.facts small{display:block;color:var(--muted);font-size:.8rem}
+.facts strong{font-weight:600}
 
-/* sections */
-section{padding:4rem 0}
-section.alt{background:var(--soft)}
-h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:.4rem;font-weight:800;color:var(--ink)}
-@media (prefers-color-scheme:dark){h2{color:#fff}}
-.lead{color:var(--muted);max-width:38rem;margin-bottom:2rem}
+section{padding:48px 0}
+.rows{margin-top:22px;border:1px solid var(--grid);background:var(--cell);border-radius:8px;overflow:hidden}
+.row{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:16px 18px;border-bottom:1px solid var(--grid)}
+.row:last-child{border-bottom:0}
+.row:hover{background:var(--green-soft)}
+.row p{margin:0;color:var(--muted)}
 
-.svc{list-style:none;border-top:2px solid var(--ink)}
-@media (prefers-color-scheme:dark){.svc{border-color:var(--green)}}
-.svc li{display:grid;grid-template-columns:minmax(10rem,16rem) 1fr;gap:1.2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
-.svc h3{font-size:1.2rem}
-.svc p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}
+.chip{border:1px solid var(--grid);background:var(--cell);border-radius:999px;padding:5px 14px;font-size:.92rem}
+.chip.new{border-color:var(--accent);background:var(--green-soft);font-weight:600}
+.label{font-weight:600;margin-top:20px}
 
-.skills{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}
-.skills h3{font-size:1.15rem;margin-bottom:.9rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chips span{border:1.5px solid var(--green);border-radius:2rem;padding:.25rem .85rem;font-weight:600;font-size:.97rem}
-.chips.soft span{border-style:dashed}
+/* AI automation */
+.ai{background:var(--cell);border-block:2px solid var(--accent)}
+.ai .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;margin-top:24px}
+.ai ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.ai li{padding-left:16px;border-left:4px solid var(--accent)}
+.ai li p{color:var(--muted)}
+.file{background:var(--code);color:var(--code-ink);border-radius:8px;overflow:hidden;box-shadow:6px 6px 0 var(--accent)}
+.file .bar{background:rgba(255,255,255,.08);padding:8px 14px;font:.8rem Consolas,monospace}
+.file pre{margin:0;padding:16px;font:.85rem/1.6 Consolas,"Courier New",monospace;overflow-x:auto;white-space:pre}
+.file em{color:#ffb36b;font-style:normal}
+.note{font-size:.9rem;color:var(--muted);margin-top:14px}
 
-.tl{list-style:none;border-left:3px solid var(--green);padding-left:1.4rem;margin-left:.35rem}
-.tl li{position:relative;padding-bottom:1.5rem}
-.tl li:before{content:'';position:absolute;left:calc(-1.4rem - 8px);top:.45rem;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--green)}
-.tl li.now:before{background:var(--green)}
+/* education */
+.tl{list-style:none;margin:22px 0 0;padding:0;border-left:3px solid var(--green)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;background:var(--cell);border:3px solid var(--accent);border-radius:50%}
 .tl time{font-weight:700;color:var(--green)}
-.tl h3{font-size:1.15rem;margin:.1rem 0}
 .tl p{color:var(--muted)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:10px}
+.cert{background:var(--cell);border:1px solid var(--grid);border-top:4px solid var(--accent);border-radius:6px;padding:14px 16px}
+.cert p{color:var(--muted);font-size:.95rem}
 
-.certs{list-style:none;display:grid;gap:1rem}
-.certs li{border-left:4px solid var(--green);padding:.2rem 0 .2rem 1rem}
-.certs h3{font-size:1.1rem}
-.certs p{color:var(--muted)}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.contact div{background:var(--cell);border:1px solid var(--grid);border-radius:8px;padding:16px}
+.contact small{display:block;color:var(--muted)}
+footer{padding:28px 0 40px;color:var(--muted);text-align:center;font-size:.9rem}
 
-#projects[hidden]{display:none}
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1.2rem}
-.proj a{display:block;text-decoration:none;border:1.5px solid var(--line);border-radius:.6rem;padding:1.1rem}
-.proj a:hover{border-color:var(--green)}
-.proj h3{font-size:1.15rem;margin-bottom:.3rem}.proj p{color:var(--muted)}
-
-.contact{background:var(--ink);color:#fff}
-.contact h2{color:#fff}
-.contact .lead{color:#c9d3de}
-.rows{list-style:none;margin:1.4rem 0 1.8rem;max-width:34rem}
-.rows li{display:flex;gap:1rem;padding:.6rem 0;border-bottom:1px solid #374454}
-.rows b{min-width:5.5rem;color:var(--mint)}
-.rows a{text-decoration:none;font-weight:600}.rows a:hover{text-decoration:underline}
-.actions{display:flex;flex-wrap:wrap;gap:.8rem}
-footer{background:#161e29;color:#9aa7b6;padding:1.2rem 0 calc(1.2rem + env(safe-area-inset-bottom));font-size:.93rem}
-
-@media (max-width:900px){
-  .svc li{grid-template-columns:minmax(8rem,12rem) 1fr}
-  .skills{gap:1.6rem}
+@media (max-width:760px){
+  .row{grid-template-columns:1fr;gap:2px}
+  .ai .grid{grid-template-columns:1fr}
+  nav a{padding:6px 8px;font-size:.88rem}
 }
-@media (max-width:720px){
-  html{scroll-padding-top:4.2rem}
-  body{font-size:1rem}
-  .bar .wrap{gap:.6rem;position:relative}
-  .menu{display:inline-flex}
-  .bar nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);border-bottom:3px solid var(--green);padding:.3rem max(1.25rem,env(safe-area-inset-right)) 1rem max(1.25rem,env(safe-area-inset-left))}
-  .bar nav.open{display:flex}
-  .bar nav a{padding:.9rem 0;border-bottom:1px solid #374454;font-size:1.05rem}
-  .bar .btn{padding:.45rem .8rem;font-size:.92rem}
-  .hero{padding:1.8rem 0 2.2rem}
-  .hero .intro p{font-size:1.05rem}
-  .fbar{font-size:.8rem}.fbar .nb{width:3.3rem;padding:.5rem}.fbar .fx{padding:.5rem .4rem}
-  .grid{grid-template-columns:1.7rem 4.9rem minmax(0,1fr)}
-  .cell{padding:.65rem .55rem;font-size:.97rem}
-  .cell.lab{font-size:.9rem}
-  .cell h1{font-size:2rem}
-  .svc li{grid-template-columns:1fr;gap:.2rem}
-  .skills{grid-template-columns:1fr;gap:1.8rem}
-  .rows li{flex-direction:column;gap:.1rem}
-  .rows a,.rows span{overflow-wrap:anywhere}
-  .actions .btn{width:100%}
-  section{padding:2.6rem 0}
-  .lead{margin-bottom:1.4rem}
+@media (prefers-reduced-motion:reduce){
+  .formula i{animation:none}
+  html{scroll-behavior:auto}
+  .btn:hover{transform:none}
 }
-@media (max-width:360px){
-  .bar .btn{display:none}
-  .grid{grid-template-columns:1.5rem 4.4rem minmax(0,1fr)}
+@media print{
+  header,.theme{display:none}
+  body{background:#fff}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.bar,.hint{display:none}}
 </style>
 </head>
 <body>
 
-<header class="bar">
+<header>
   <div class="wrap">
-    <a class="brand" href="#top">Noor Ahmad</a>
-    <nav aria-label="Main" id="mainNav">
+    <a class="logo" href="#top">Noor Ahmad</a>
+    <nav aria-label="Main">
       <a href="#work">What I do</a>
       <a href="#skills">Skills</a>
+      <a href="#ai-automation">AI Automation</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn" href="Noor-Ahmad-CV-Computer-Operator.pdf" download>Download CV</a>
-    <button class="menu" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
   </div>
 </header>
 
 <main id="top">
-<section class="hero" style="padding-bottom:3.4rem">
-  <div class="wrap">
-    <div class="intro">
-      <p>Fresher in Karachi looking for a Computer Operator, Data Entry or Office Assistant job. This sheet is my profile. Tap or click any cell.</p>
+  <div class="wrap hero">
+    <div class="formula" aria-hidden="true"><b>B1</b><span>=Noor Ahmad<i></i></span></div>
+    <h1>Noor Ahmad, <mark>Computer Operator</mark></h1>
+    <p class="lead">Fresher in Karachi looking for a Computer Operator, Data Entry or Office Assistant job. I do careful office work in Excel and Word, and I use Claude to automate repeat tasks.</p>
+    <div class="cta">
+      <a class="btn primary" href="Noor-Ahmad-CV-Computer-Operator.pdf">Download CV</a>
+      <a class="btn ghost" href="https://wa.me/923478302597?text=Assalam%20o%20Alaikum%20Noor%2C%20I%20saw%20your%20portfolio.">WhatsApp me</a>
     </div>
+    <div class="facts">
+      <div><small>Role</small><strong>Computer Operator, Data Entry, Office Assistant</strong></div>
+      <div><small>City</small><strong>Karachi, Pakistan</strong></div>
+      <div><small>Tools</small><strong>MS Excel, Word, PowerPoint, HTML, CSS, JavaScript</strong></div>
+      <div><small>Status</small><strong>Fresher, available for work</strong></div>
+    </div>
+  </div>
 
-    <div class="sheet" role="group" aria-label="Profile shown as a spreadsheet">
-      <div class="fbar" aria-live="polite">
-        <span class="nb" id="nb">B1</span><span class="fx">fx</span><span class="fv" id="fv">Noor Ahmad</span>
+  <section id="work">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <p class="lead">Office computer work done carefully, plus basic web pages.</p>
+      <div class="rows">
+        <div class="row"><h3>Data entry</h3><p>Typing records, lists and forms into Excel or Word accurately.</p></div>
+        <div class="row"><h3>Document formatting</h3><p>Letters, tables, reports and application forms made neat and consistent.</p></div>
+        <div class="row"><h3>Excel work</h3><p>Formulas, sorting, filtering and charts to organise and summarise data.</p></div>
+        <div class="row"><h3>Simple websites</h3><p>Responsive pages in HTML, CSS and JavaScript, like this one.</p></div>
+        <div class="row"><h3>AI automation</h3><p>Claude Skills and clear instructions so repeat work gets done faster.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section id="skills" style="padding-top:8px">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="lead">What I use every day, and how I work.</p>
+      <p class="label">Hard skills</p>
+      <div class="chips">
+        <span class="chip">MS Excel</span><span class="chip">MS Word</span><span class="chip">MS PowerPoint</span>
+        <span class="chip">Data entry</span><span class="chip">Document formatting</span><span class="chip">Email and internet</span>
+        <span class="chip">File management</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+        <span class="chip new">Claude Skills</span><span class="chip new">AI Automation</span><span class="chip new">Prompt writing</span>
+      </div>
+      <p class="label">Soft skills</p>
+      <div class="chips">
+        <span class="chip">Accuracy</span><span class="chip">Attention to detail</span><span class="chip">Time management</span>
+        <span class="chip">Organised</span><span class="chip">Teamwork</span><span class="chip">Quick learner</span><span class="chip">Honest and punctual</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai-automation" class="ai">
+    <div class="wrap">
+      <h2>AI Automation</h2>
+      <p class="lead">I build Claude Skills and write clear instructions, so Claude does repeat work the same way every time.</p>
       <div class="grid">
-        <div class="ch"></div><div class="ch">A</div><div class="ch">B</div>
+        <ul>
+          <li><h3>Create Claude Skills</h3><p>A skill is a file of instructions that tells Claude exactly how to do one task, such as making a CV, study notes or web content.</p></li>
+          <li><h3>Instruction writing</h3><p>Clear steps, formats and rules, so the result comes out right the first time.</p></li>
+          <li><h3>Work automation</h3><p>Documents, CVs, posts and notes are made faster, with less manual typing.</p></li>
+          <li><h3>Check before use</h3><p>I review every AI output myself for mistakes before it is used.</p></li>
+        </ul>
+        <div>
+          <div class="file" role="img" aria-label="Example of a Claude skill file with instructions">
+            <div class="bar">cv-builder / SKILL.md</div>
+<pre>---
+name: cv-builder
+description: <em>Make a clean one-page CV
+  for a fresher job.</em>
+---
 
-        <div class="rh">1</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A1" data-f="Name">Name</div>
-        <div class="cell big" role="button" tabindex="0" data-ref="B1" data-f="Noor Ahmad" aria-selected="true"><h1>Noor Ahmad</h1></div>
-
-        <div class="rh">2</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A2" data-f="Role">Role</div>
-        <div class="cell" role="button" tabindex="0" data-ref="B2" data-f="=CONCAT(&quot;Computer Operator, &quot;,&quot;Data Entry, &quot;,&quot;Office Assistant&quot;)">Computer Operator, Data Entry, Office Assistant</div>
-
-        <div class="rh">3</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A3" data-f="City">City</div>
-        <div class="cell" role="button" tabindex="0" data-ref="B3" data-f="Karachi, Pakistan">Karachi, Pakistan</div>
-
-        <div class="rh">4</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A4" data-f="Tools">Tools</div>
-        <div class="cell" role="button" tabindex="0" data-ref="B4" data-f="=TEXTJOIN(&quot;, &quot;,TRUE,&quot;MS Excel&quot;,&quot;MS Word&quot;,&quot;MS PowerPoint&quot;,&quot;HTML&quot;,&quot;CSS&quot;,&quot;JavaScript&quot;)">MS Excel, MS Word, MS PowerPoint, HTML, CSS, JavaScript</div>
-
-        <div class="rh">5</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A5" data-f="Studying">Studying</div>
-        <div class="cell" role="button" tabindex="0" data-ref="B5" data-f="BBIT at Virtual University, DAE (Computer Information Technology) at SBTE">BBIT at Virtual University and DAE (CIT) at SBTE</div>
-
-        <div class="rh">6</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A6" data-f="Status">Status</div>
-        <div class="cell" role="button" tabindex="0" data-ref="B6" data-f="Fresher, available for work">Fresher, available for work</div>
-
-        <div class="rh">7</div>
-        <div class="cell lab" role="button" tabindex="0" data-ref="A7" data-f="Contact">Contact</div>
-        <div class="cell" data-ref="B7" data-f="=HYPERLINK(&quot;Noor-Ahmad-CV-Computer-Operator.pdf&quot;,&quot;Download CV&quot;)">
-          <div class="links"><a href="Noor-Ahmad-CV-Computer-Operator.pdf" download>Download CV</a><a href="#contact">Contact me</a></div>
+<em>Instructions for Claude</em>
+1. Ask for the job title first.
+2. Keep the CV to one page, no photo.
+3. Put skills before education.
+4. Use simple words, no long lines.
+5. Check names and dates twice.</pre>
+          </div>
+          <p class="note">A short example of the kind of file I write for Claude.</p>
         </div>
       </div>
     </div>
-    <p class="hint"><span class="kb">Tip: use the arrow keys or click to move between cells.</span><span class="touch">Tap any cell to see its formula.</span></p>
-  </div>
-</section>
+  </section>
 
-<section id="work">
-  <div class="wrap">
-    <h2>What I do</h2>
-    <p class="lead">Office computer work done carefully, plus basic web pages.</p>
-    <ul class="svc">
-      <li><h3>Data entry</h3><p>Typing records, lists and forms into Excel or Word accurately.</p></li>
-      <li><h3>Document formatting</h3><p>Letters, tables, reports and application forms made neat and consistent.</p></li>
-      <li><h3>Excel work</h3><p>Formulas, sorting, filtering and charts to organise and summarise data.</p></li>
-      <li><h3>Simple websites</h3><p>Responsive pages in HTML, CSS and JavaScript, like this one.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section id="projects" hidden>
-  <div class="wrap">
-    <h2>Sample work</h2>
-    <p class="lead">A few things I have made.</p>
-    <div class="proj" id="projList"></div>
-  </div>
-</section>
-
-<section id="skills" class="alt">
-  <div class="wrap">
-    <h2>Skills</h2>
-    <p class="lead">What I use every day, and how I work.</p>
-    <div class="skills">
-      <div>
-        <h3>Hard skills</h3>
-        <div class="chips">
-          <span>MS Excel</span><span>MS Word</span><span>MS PowerPoint</span><span>Data entry</span><span>Document formatting</span><span>Email and internet</span><span>File management</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-      </div>
-      <div>
-        <h3>Soft skills</h3>
-        <div class="chips soft">
-          <span>Accuracy</span><span>Attention to detail</span><span>Time management</span><span>Organised</span><span>Teamwork</span><span>Quick learner</span><span>Honest and punctual</span>
-        </div>
+  <section id="education">
+    <div class="wrap">
+      <h2>Education and certificates</h2>
+      <p class="lead">My path so far, oldest first.</p>
+      <ol class="tl">
+        <li><time>2023</time><h3>Matric, Science</h3><p>Board of Secondary Education Karachi. 675/1100 (61.36%).</p></li>
+        <li><time>2025</time><h3>Intermediate, Pre-Engineering</h3><p>Board of Intermediate Education Karachi.</p></li>
+        <li><time>Fall 2026</time><h3>BBIT, Virtual University of Pakistan</h3><p>Zero semester, enrolled.</p></li>
+        <li><time>Now to 2028</time><h3>DAE, Computer Information Technology</h3><p>Sindh Board of Technical Education (SBTE).</p></li>
+      </ol>
+      <p class="label">Certificates</p>
+      <div class="certs">
+        <div class="cert"><h3>MS Office</h3><p>Self-learning e-learning course, June 2026.</p></div>
+        <div class="cert"><h3>Website Development 1: HTML, CSS and JavaScript</h3><p>Bano Qabil (Al-Khidmat), 3 months, December 2023 to March 2024.</p></div>
+        <div class="cert"><h3>Health, Safety and Environment (HSE)</h3><p>Saylani, 3 months, November 2026.</p></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="education">
-  <div class="wrap">
-    <h2>Education and certificates</h2>
-    <p class="lead">My path so far, oldest first.</p>
-    <ol class="tl">
-      <li><time>2023</time><h3>Matric, Science</h3><p>Board of Secondary Education Karachi. 675/1100 (61.36%).</p></li>
-      <li><time>2025</time><h3>Intermediate, Pre-Engineering</h3><p>Board of Intermediate Education Karachi.</p></li>
-      <li class="now"><time>Fall 2026</time><h3>BBIT, Virtual University of Pakistan</h3><p>Zero semester, enrolled.</p></li>
-      <li class="now"><time>Now to 2028</time><h3>DAE, Computer Information Technology</h3><p>Sindh Board of Technical Education (SBTE).</p></li>
-    </ol>
-    <h3 style="margin:1.6rem 0 1rem;font-size:1.3rem">Certificates</h3>
-    <ul class="certs">
-      <li><h3>MS Office</h3><p>Self-learning e-learning course, June 2026.</p></li>
-      <li><h3>Website Development 1: HTML, CSS and JavaScript</h3><p>Bano Qabil (Al-Khidmat), 3 months, December 2023 to March 2024.</p></li>
-      <li><h3>Health, Safety and Environment (HSE)</h3><p>Saylani, 3 months, November 2026.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p class="lead">Message me on WhatsApp or call. I can start quickly.</p>
-    <ul class="rows">
-      <li><b>Phone</b><a href="tel:+923478302597">+92 347 8302597</a></li>
-      <li><b>Email</b><a href="mailto:noorahmad7316125@gmail.com">noorahmad7316125@gmail.com</a></li>
-      <li><b>Location</b><span>Sector 5-D, New Karachi, Karachi</span></li>
-    </ul>
-    <div class="actions">
-      <a class="btn" href="https://wa.me/923478302597?text=Assalam%20o%20Alaikum%20Noor%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">WhatsApp me</a>
-      <a class="btn ghost" href="Noor-Ahmad-CV-Computer-Operator.pdf" download>Download CV</a>
+  <section id="contact" style="padding-top:8px">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="lead">Message me on WhatsApp or call. I can start quickly.</p>
+      <div class="contact">
+        <div><small>Phone</small><a href="tel:+923478302597">+92 347 8302597</a></div>
+        <div><small>Email</small><a href="mailto:noorahmad7316125@gmail.com">noorahmad7316125@gmail.com</a></div>
+        <div><small>Location</small>Sector 5-D, New Karachi, Karachi</div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/923478302597?text=Assalam%20o%20Alaikum%20Noor%2C%20I%20saw%20your%20portfolio.">WhatsApp me</a>
+        <a class="btn ghost" href="Noor-Ahmad-CV-Computer-Operator.pdf">Download CV</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<footer><div class="wrap">© <span id="yr">2026</span> Noor Ahmad, Karachi</div></footer>
+<footer>© 2026 Noor Ahmad, Karachi</footer>
 
 <script>
-/* ---- Sample work: add your projects here. Leave empty to hide the section. ----
-   Example: { title: "Student data sheet", text: "Excel sheet with formulas and charts.", url: "https://..." } */
-const PROJECTS = [];
-
 (function(){
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  if (PROJECTS.length){
-    const list = document.getElementById('projList');
-    PROJECTS.forEach(function(p){
-      const a = document.createElement('a');
-      a.href = p.url || '#'; if (p.url) { a.target = '_blank'; a.rel = 'noopener'; }
-      const h = document.createElement('h3'); h.textContent = p.title;
-      const t = document.createElement('p'); t.textContent = p.text || '';
-      a.append(h, t); list.appendChild(a);
-    });
-    document.getElementById('projects').hidden = false;
-    const nav = document.querySelector('.bar nav');
-    const link = document.createElement('a'); link.href = '#projects'; link.textContent = 'Sample work';
-    nav.insertBefore(link, nav.children[1]);
-  }
-
-  /* mobile menu */
-  const mb = document.getElementById('menuBtn'), nav = document.getElementById('mainNav');
-  function setMenu(open){ nav.classList.toggle('open', open); mb.setAttribute('aria-expanded', open ? 'true' : 'false'); }
-  mb.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
-  nav.addEventListener('click', function(e){ if (e.target.tagName === 'A') setMenu(false); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setMenu(false); });
-
-  /* spreadsheet hero */
-  const cells = Array.from(document.querySelectorAll('.cell[data-ref]'));
-  const nb = document.getElementById('nb'), fv = document.getElementById('fv');
-  function pick(c){
-    cells.forEach(function(x){ x.removeAttribute('aria-selected'); });
-    c.setAttribute('aria-selected','true');
-    nb.textContent = c.dataset.ref; fv.textContent = c.dataset.f;
-  }
-  cells.forEach(function(c){
-    c.addEventListener('click', function(){ pick(c); });
-  });
-  const byRef = {}; cells.forEach(function(c){ byRef[c.dataset.ref] = c; });
-  function move(ref, dc, dr){
-    const col = ref.charCodeAt(0) + dc, row = parseInt(ref.slice(1),10) + dr;
-    return byRef[String.fromCharCode(col) + row];
-  }
-  document.querySelector('.sheet').addEventListener('keydown', function(e){
-    const c = e.target.closest('.cell[data-ref]'); if (!c) return;
-    const d = {ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
-    if (e.key === 'Enter' || e.key === ' '){ if (c.getAttribute('role') === 'button'){ e.preventDefault(); pick(c); } return; }
-    if (!d) return;
-    const n = move(c.dataset.ref, d[0], d[1]);
-    if (n){ e.preventDefault(); n.focus(); pick(n); }
+  var root=document.documentElement,btn=document.getElementById('theme');
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
   });
 })();
 </script>
